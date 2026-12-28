@@ -1,0 +1,62 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-100 p-4">
+    <form 
+      (ngSubmit)="submitForm()" 
+      class="w-full max-w-md bg-white p-8 rounded-xl shadow-md space-y-5"
+      [formGroup]="loginForm">
+      <h2 class="text-2xl font-bold text-gray-800 text-center">Iniciar Sesión</h2>
+  
+      <!-- Campo Nombre -->
+      <div>
+        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">
+          Nombre
+        </label>
+        <input 
+          type="text" 
+          id="name" 
+          name="username" 
+          placeholder="Neeko Alvarez"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+          formControlName="username"
+        >
+      </div>
+  
+      <!-- Campo Correo -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">
+          Correo Electrónico
+        </label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="neeko.alvarez@neeko.com"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+          formControlName="email"
+        >
+      </div>
+  
+      <!-- Campo Contraseña -->
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">
+          Contraseña
+        </label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="**********"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+          formControlName="password"
+        >
+      </div>
+  
+      <!-- Botón Submit -->
+      <button 
+        type="submit"
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow transition duration-200 cursor-pointer"
+      >
+        Iniciar Sesión
+      </button>
+    </form>
+  </div>
+  

@@ -1,0 +1,14 @@
+[
+    {   
+        "name": "Añadir integrante",
+        "triggers": "!add, !añadir, !agregar",
+        "cooldown": 5,
+        "desc": "Agrega a una persona al grupo colocando su numero alado"
+        },
+    {
+        "name": "Sticker random",
+        "triggers": "!rs, !randomsticker",
+        "cooldown": 2,
+        "desc": "Envia un sticker aleatorio de la base de datos"
+        }
+]

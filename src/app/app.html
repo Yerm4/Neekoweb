@@ -1,0 +1,29 @@
+<nav class="bg-white border-b border-gray-200 px-6 py-4">
+  <div class="max-w-6xl mx-auto flex justify-between items-center">
+    
+    <!-- Logo o nombre de la app -->
+    <a routerLink="/" class="text-xl font-bold text-gray-800">
+      MiApp
+    </a>
+
+    <!-- Enlaces de navegación -->
+    <div class="flex items-center space-x-6">
+      <a 
+        routerLink="/" 
+        routerLinkActive="text-blue-600 font-semibold" 
+        class="text-gray-600 hover:text-blue-600 transition-colors">
+        Inicio
+      </a>
+      
+      <a 
+        routerLink="/login" 
+        routerLinkActive="bg-blue-700" 
+        class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors">
+        Login
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<router-outlet/>
